@@ -20,7 +20,7 @@ Use the **Release** to get the most stable and updated version of the Measuring 
 
 ## License
 
-Measuring Outcome by Scrum Facilitators is licensed under [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/). All the materials in this repository are subject to this license.
+Measuring Outcome by Scrum Facilitators is licensed under [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/). All the materials in this repository are subject to this license. There is a slight 0,000001% chance that you will find a better design for this exercise. Feel free to change this. If you decide to do this, don't forget to mention us in your design ;) 
 
 ***
 
