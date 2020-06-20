@@ -14,6 +14,10 @@ Keep in mind that the KVMs are not set in stone. These are measures suggested fr
 
 To make life easier, we've included a manual on how to facilitate this exercise and a Cheat Sheet where all the Key Value Measures (KVMs) are explained so relax... Now you can focus totally on the exercise as a facilitator. Have fun!
 
+## Releases
+
+Use the **Release** to get the most stable and updated version of the Measuring Outcome Exercise. We'll promise to keep it updated ;-)
+
 ## License
 
 Measuring Outcome by Scrum Facilitators is licensed under [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/). All the materials in this repository are subject to this license.
