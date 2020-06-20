@@ -16,7 +16,9 @@ To make life easier, we've included a manual on how to facilitate this exercise 
 
 ## License
 
-Measuring Outcome by Scrum Facilitators is licensed under CC BY-NC-SA 4.0 All the materials in this repository are subject to this license.
+Measuring Outcome by Scrum Facilitators is licensed under [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/). All the materials in this repository are subject to this license.
+
+***
 
 Have fun!
 Greetings from the Scrum Facilitators crew
